@@ -2303,7 +2303,7 @@ const hd8='<div class="hd"><b>NO BULLSHIT.</b><span>08 · LOVE &amp; ENTOURAGE</
  phr8=t=>String(t||'').split(/(?<=[.!?…])\s+|\n+/).map(x=>x.trim()).filter(x=>x.length>2);
 let tim8=0;
 function book8(){const l=LV(),r=RQ(),non=l.ch.includes(8),pages=non?[]:PG8.filter(p=>p[2].some(i=>l.ch.includes(i))),has=k=>pages.some(p=>p[0]===k),now=Date.now();
- const OR8={0:['seule'],1:['voeux','seule'],2:['deux','voeux'],3:['deux','voeux'],4:['flou','vu','frigo','voeux'],5:['frigo','pardon'],6:['gens','pardon'],7:['gens']},ord8=[...new Set([].concat(...l.ch.map(c=>OR8[c]||[]),['gens'],PG8.map(p=>p[0])))],rk8=k=>ord8.indexOf(k);pages.sort((a,b)=>rk8(a[0])-rk8(b[0]));
+ const OR8={0:['seule'],1:['seule','voeux'],2:['deux','voeux'],3:['deux','voeux'],4:['flou','vu','frigo','voeux'],5:['frigo','pardon'],6:['gens','pardon'],7:['gens']},ord8=[...new Set([].concat(...l.ch.map(c=>OR8[c]||[]),['gens'],PG8.map(p=>p[0])))].filter(k=>k!=='voeux').concat('voeux'),rk8=k=>ord8.indexOf(k);pages.sort((a,b)=>rk8(a[0])-rk8(b[0]));
  const choix=`<div class="pc c8">${CH8.map((x,i)=>`<button ${Z8('ch',i)} class="${l.ch.includes(i)?'on':''}" aria-pressed="${l.ch.includes(i)}">${nb(x)}</button>`).join('')}</div>`;
  const suite=!l.ch.length?'':non?`<p class="sl4">${nb('Je ne vais pas t’inventer un problème. Reviens quand tu veux.')}</p><button class="zp" data-q style="justify-content:center;margin-top:16px"><b>← RUBRIQUES</b></button>`:`<p class="ck">${nb('Ton chemin')}</p><ol class="ch8">${ord8.filter(k=>k==='gens'||has(k)).map(k=>`<li>${nb(k==='gens'?'Tes gens. Les vrais.':pages.find(p=>p[0]===k)[1])}</li>`).join('')}</ol><button class="bg" ${Z8('go')}>${nb('C’est parti')}</button>`;
  /* tes gens */
