@@ -1609,7 +1609,7 @@ function amb(a,n,o,t,v){let c=AMBC.get(a);if(!c){c={};AMBC.set(a,c)}
 let sBus=null,sCtx=null,sAmb=null,sTp=false;
 const sPret=()=>!!(mac&&mac.state==='running'&&S.sn!==0);
 /* un bruit ne part que si le navigateur l’autorise tout de suite : jamais en retard */
-function son(n,v,d=0){if(n==='cran'||n==='souffle'||n==='page'||n==='livre')return;const a=maud();if(!a||!SONS[n])return;const go=()=>{if(sCtx!==a){sCtx=a;sBus=a.createDynamicsCompressor();sBus.threshold.value=-12;sBus.ratio.value=5;const m=a.createGain();m.gain.value=.8;sBus.connect(m).connect(a.destination)}
+function son(n,v,d=0){if(document.getElementById('insg'))return;if(n==='cran'||n==='souffle'||n==='page'||n==='livre')return;const a=maud();if(!a||!SONS[n])return;const go=()=>{if(sCtx!==a){sCtx=a;sBus=a.createDynamicsCompressor();sBus.threshold.value=-12;sBus.ratio.value=5;const m=a.createGain();m.gain.value=.8;sBus.connect(m).connect(a.destination)}
  let o=sBus;const t=a.currentTime+.012+d;if(n==='oiseaux'||n==='grillons'){if(sAmb)sAmb.gain.setTargetAtTime(0,a.currentTime,.12);sAmb=a.createGain();sAmb.connect(sBus);o=sAmb}const g=a.createGain();g.gain.value=FO[n]||1;g.connect(o);AMB[n]?amb(a,n,g,t,v):SONS[n](a,g,t,v)};
  if(a.state==='running')return go();const t0=performance.now();a.resume().then(()=>{if(performance.now()-t0<350)go()}).catch(()=>{})}
 /* le stylo : un seul frottement continu, qui suit la vitesse de la main */
