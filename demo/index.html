@@ -2837,7 +2837,7 @@ function affRows(){const d=D(),L=[];const EX=()=>(d.ex||[]).forEach((x,i)=>L.pus
  const pr=(d.p&&d.p.t||'').trim();if(affNuit()){if(pr)L.push({k:'p',t:pr,lb:'Ma priorité',on:!!d.p.d});L.push({k:'pdm',t:'',on:false,w:2})}else L.push(pr?{k:'p',t:pr,lb:'Ma priorité',on:!!d.p.d}:{k:'pw',t:'Écrire ma priorité du jour',on:false,w:1});
  const w=d.w||0,g=S.goal||6;L.push({k:'w',t:'Boire '+g+' verres d’eau',lb:Math.min(w,g)+' / '+g+' verres',on:w>=g});
  const SEC={},GN=['Le matin','Dans la journée','Le soir','Pour le plaisir'];try{HBC.forEach(([n,Q],i)=>Q.forEach(([k])=>SEC['c'+k]=i))}catch(e){}
- const H=habL().map(([id,t])=>({id,t,s:SEC[id]??9})).sort((a,b)=>a.s-b.s);H.forEach(({id,t,s})=>L.push({k:'h'+id,t:cap(String(t)),on:!!(d.b&&d.b[id]),g:s===9?'Mes habitudes à moi':GN[s]||(HBC[s]&&HBC[s][0])||''}));if(!H.length)L.push({k:'hx',t:'Choisir mes habitudes',on:false,x:1});EX();return L}
+ const gm=t=>{t=String(t).toLowerCase();return/(matin|réveil|reveil|me lever|alarme|douche|m’habiller|m'habiller|petit[- ]déj|brosser)/.test(t)?0:/(soir|coucher|dormir|démaquill|nuit|demain|pyjama)/.test(t)?2:/(pause|déjeuner|midi|marcher|eau|projet)/.test(t)?1:9};const H=habL().map(([id,t])=>({id,t,s:SEC[id]??gm(t)})).sort((a,b)=>a.s-b.s);H.forEach(({id,t,s})=>L.push({k:'h'+id,t:cap(String(t)),on:!!(d.b&&d.b[id]),g:s===9?'Mes habitudes à moi':GN[s]||(HBC[s]&&HBC[s][0])||''}));if(!H.length)L.push({k:'hx',t:'Choisir mes habitudes',on:false,x:1});EX();return L}
 function agL(){try{if(affNuit()||durJ(D()))return[];const j=(new Date().getDay()+6)%7;return(W().ev||[]).filter(e=>e.d===j&&e.s!=null).map(e=>e.s+'|'+e.t)}catch(e){return[]}}
 function agOn(k){const d=D();return!!(d.ag&&d.ag[k])}
 function agAll(){return agL().every(agOn)}
