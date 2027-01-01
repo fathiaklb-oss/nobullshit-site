@@ -9,7 +9,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800;900&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#ece2cf;--card:#f8f1e4;--red:#e3141b;--deep:#a8131c;--ink:#171717;--brun:#3a3330;--soft:#655c51;--line:#d3c5ab;--ow:#fbf4e8;--nuit:#080c23}
+:root{--bg:#ece2cf;--card:#f8f1e4;--ink:#171717;--brun:#3a3330;--soft:#655c51;--line:#d3c5ab;--ow:#fbf4e8;--nuit:#080c23}
+:root,html[data-th="0"]{--red:#e3141b;--deep:#a8131c;--on:#ffffff;--t1:#d81f26;--f1:#f0e6d6;--t2:#373334;--f2:#f0e6d6;--t3:#a81525;--f3:#f0e6d6;--t4:#dc3a2f;--f4:#f0e6d6;--t5:#660a18;--f5:#f0e6d6;--t6:#dc1b2a;--f6:#f0e6d6;--t7:#cfbc9c;--f7:#171717;--t8:#bc142d;--f8:#f0e6d6;--t9:#d8262c;--f9:#f0e6d6;--t10:#870f1e;--f10:#f0e6d6;--t11:#b29d7b;--f11:#f0e6d6;--t12:#41070f;--f12:#f0e6d6;}
+html[data-th="1"]{--red:#7d1730;--deep:#560d1f;--on:#ffffff;--t1:#d12650;--f1:#f0e6d6;--t2:#373334;--f2:#f0e6d6;--t3:#a21b3c;--f3:#f0e6d6;--t4:#d5365d;--f4:#f0e6d6;--t5:#620e22;--f5:#f0e6d6;--t6:#d4234e;--f6:#f0e6d6;--t7:#cd9eaa;--f7:#171717;--t8:#b51b41;--f8:#f0e6d6;--t9:#d12d55;--f9:#f0e6d6;--t10:#82142f;--f10:#f0e6d6;--t11:#b07d8a;--f11:#f0e6d6;--t12:#3f0916;--f12:#f0e6d6;}
+html[data-th="2"]{--red:#dc3472;--deep:#a81f52;--on:#ffffff;--t1:#d32465;--f1:#f0e6d6;--t2:#373335;--f2:#f0e6d6;--t3:#a4194c;--f3:#f0e6d6;--t4:#d73470;--f4:#f0e6d6;--t5:#630d2d;--f5:#f0e6d6;--t6:#d62164;--f6:#f0e6d6;--t7:#ce9daf;--f7:#171717;--t8:#b71953;--f8:#f0e6d6;--t9:#d32b69;--f9:#f0e6d6;--t10:#84123c;--f10:#f0e6d6;--t11:#b07d90;--f11:#f0e6d6;--t12:#3f091d;--f12:#f0e6d6;}
+html[data-th="3"]{--red:#c3aee8;--deep:#a78cd8;--on:#171717;--t1:#6837c0;--f1:#f0e6d6;--t2:#353436;--f2:#f0e6d6;--t3:#4f2895;--f3:#f0e6d6;--t4:#7445c6;--f4:#f0e6d6;--t5:#2f165a;--f5:#f0e6d6;--t6:#6834c3;--f6:#f0e6d6;--t7:#b0a3c8;--f7:#171717;--t8:#5729a7;--f8:#f0e6d6;--t9:#6d3dc1;--f9:#f0e6d6;--t10:#3f1e78;--f10:#f0e6d6;--t11:#9182ab;--f11:#f0e6d6;--t12:#1e0e3a;--f12:#f0e6d6;}
+html[data-th="4"]{--red:#b04d27;--deep:#7f3417;--on:#ffffff;--t1:#ca582d;--f1:#f0e6d6;--t2:#373433;--f2:#f0e6d6;--t3:#9d4320;--f3:#f0e6d6;--t4:#cf653c;--f4:#f0e6d6;--t5:#5f2711;--f5:#f0e6d6;--t6:#ce5729;--f6:#f0e6d6;--t7:#cbaca0;--f7:#171717;--t8:#af4821;--f8:#f0e6d6;--t9:#cb5d33;--f9:#f0e6d6;--t10:#7e3418;--f10:#f0e6d6;--t11:#ae8c7f;--f11:#f0e6d6;--t12:#3d190b;--f12:#f0e6d6;}
+html[data-th="5"]{--red:#16764a;--deep:#0d5233;--on:#ffffff;--t1:#27d083;--f1:#171717;--t2:#333735;--f2:#f0e6d6;--t3:#1ba264;--f3:#f0e6d6;--t4:#36d58c;--f4:#171717;--t5:#0e623c;--f5:#f0e6d6;--t6:#23d483;--f6:#171717;--t7:#9ecdb7;--f7:#171717;--t8:#1bb56e;--f8:#f0e6d6;--t9:#2ed086;--f9:#171717;--t10:#148250;--f10:#f0e6d6;--t11:#7db099;--f11:#171717;--t12:#093f26;--f12:#f0e6d6;}
+html[data-th="6"]{--red:#81d8d0;--deep:#58bab1;--on:#171717;--t1:#3abdb1;--f1:#171717;--t2:#343636;--f2:#f0e6d6;--t3:#2b9289;--f3:#f0e6d6;--t4:#49c2b7;--f4:#171717;--t5:#185852;--f5:#f0e6d6;--t6:#38bfb3;--f6:#171717;--t7:#a4c7c4;--f7:#171717;--t8:#2da398;--f8:#f0e6d6;--t9:#40beb2;--f9:#171717;--t10:#21756d;--f10:#f0e6d6;--t11:#83aaa6;--f11:#171717;--t12:#103835;--f12:#f0e6d6;}
+html[data-th="7"]{--red:#2a2725;--deep:#4a4440;--on:#ffffff;--t1:#7c7c7c;--f1:#f0e6d6;--t2:#353535;--f2:#f0e6d6;--t3:#5f5f5f;--f3:#f0e6d6;--t4:#868686;--f4:#f0e6d6;--t5:#383838;--f5:#f0e6d6;--t6:#7c7c7c;--f6:#f0e6d6;--t7:#b6b6b6;--f7:#171717;--t8:#686868;--f8:#f0e6d6;--t9:#7f7f7f;--f9:#f0e6d6;--t10:#4b4b4b;--f10:#f0e6d6;--t11:#979797;--f11:#f0e6d6;--t12:#242424;--f12:#f0e6d6;}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:70px}
 body{background:var(--bg);color:var(--ink);font:600 16px/1.45 Inter,system-ui,sans-serif}
@@ -18,13 +26,13 @@ h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:900;letter-spaci
 a{color:inherit}
 .top{position:sticky;top:0;z-index:6;display:flex;align-items:center;justify-content:space-between;padding:12px 2px;background:var(--bg)}
 .logo{font:900 19px "Inter Tight",sans-serif;letter-spacing:-.04em;text-decoration:none}
-.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--red);color:#fff;font:800 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--red);color:var(--on);font:800 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
 .top .pill{min-height:40px;padding:0 16px;font-size:14px}
 .hero{position:relative;border-radius:28px;overflow:hidden;background:var(--nuit) url(img/scene.jpg) center bottom/100% auto no-repeat;color:var(--ow);padding:18px 18px 215px}
 .hero .r{display:flex;justify-content:space-between;font:800 13px Inter,sans-serif;letter-spacing:.02em;text-transform:uppercase}
 .hero h1{font-size:38px;margin:10px 0 14px}
 .now{position:relative;z-index:1;background:var(--ow);color:var(--ink);border-radius:22px;padding:16px 16px 18px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-.now .k{font:800 12px Inter,sans-serif;letter-spacing:.12em;color:var(--red);text-transform:uppercase}
+.now .k{font:800 12px Inter,sans-serif;letter-spacing:.12em;color:color-mix(in srgb,var(--red) 72%,#000);text-transform:uppercase}
 .now p.t{font:800 18px/1.25 Inter,sans-serif;margin:4px 0 12px}
 .now form{display:flex;flex-direction:column;gap:8px}
 .now input{min-height:50px;border-radius:999px;border:2px solid var(--ink);padding:0 18px;font:600 16px Inter,sans-serif;background:#fff;color:var(--ink)}
@@ -47,19 +55,20 @@ a{color:inherit}
 .pan p{color:var(--soft);margin-bottom:14px}
 .ecran{border-radius:22px;overflow:hidden;border:3px solid var(--ink);height:460px;background:var(--ink)}
 .ecran img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
-.rub{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.rub div{border-radius:18px;padding:10px 10px 12px;min-height:104px;display:flex;flex-direction:column;justify-content:space-between;background:var(--red);color:var(--ow);font:900 13px/1.05 "Inter Tight",sans-serif;text-transform:uppercase;letter-spacing:-.01em;hyphens:auto}
-.rub div:nth-child(3n+2){background:var(--brun)}.rub div:nth-child(3n){background:var(--deep)}
-.rub b{font-size:34px;opacity:.38;letter-spacing:-.05em}
+.rub{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.rub div{border-radius:20px;padding:12px 13px 14px;min-height:128px;display:flex;flex-direction:column;background:var(--red);color:var(--ow);font:900 14px/1.05 "Inter Tight",sans-serif;text-transform:uppercase;letter-spacing:-.01em}
+.rub div:nth-child(1){background:var(--t1);color:var(--f1)}.rub div:nth-child(2){background:var(--t2);color:var(--f2)}.rub div:nth-child(3){background:var(--t3);color:var(--f3)}.rub div:nth-child(4){background:var(--t4);color:var(--f4)}.rub div:nth-child(5){background:var(--t5);color:var(--f5)}.rub div:nth-child(6){background:var(--t6);color:var(--f6)}.rub div:nth-child(7){background:var(--t7);color:var(--f7)}.rub div:nth-child(8){background:var(--t8);color:var(--f8)}.rub div:nth-child(9){background:var(--t9);color:var(--f9)}.rub div:nth-child(10){background:var(--t10);color:var(--f10)}.rub div:nth-child(11){background:var(--t11);color:var(--f11)}.rub div:nth-child(12){background:var(--t12);color:var(--f12)}
+.rub b{font-size:34px;opacity:.45;letter-spacing:-.05em;margin-bottom:auto}
+.rub small{display:block;margin-top:6px;font:700 13px/1.25 Inter,sans-serif;text-transform:none;letter-spacing:0;opacity:.92}
 .bouger{display:flex;align-items:center;gap:14px;border:2.5px solid var(--ink);background:var(--card);border-radius:24px;padding:14px 18px;margin-bottom:8px}
 .bouger strong{font:900 24px "Inter Tight",sans-serif;text-transform:uppercase;letter-spacing:-.03em}
 .bouger span{font-weight:700;font-size:14px;line-height:1.25}
-.fin{margin-top:34px;background:var(--red);color:var(--ow);border-radius:28px;padding:24px 20px}
+.fin{margin-top:34px;background:var(--red);color:var(--on);border-radius:28px;padding:24px 20px}
 .fin h2{font-size:36px;margin-bottom:10px}
 .fin ul{list-style:none;margin:16px 0 18px}
-.fin li{padding:10px 0;border-top:1px solid rgba(255,255,255,.3);font-weight:700}
+.fin li{padding:10px 0;border-top:1px solid currentColor;border-top-color:color-mix(in srgb,currentColor 30%,transparent);font-weight:700}
 .fin li b{font:900 22px "Inter Tight",sans-serif}
-.fin .pill{background:var(--ink);width:100%}
+.fin .pill{background:var(--ink);color:var(--ow);width:100%}
 .faq{margin-top:14px;background:var(--card);border-radius:28px;padding:20px 18px 6px}
 .faq h2{font-size:32px;margin-bottom:6px}
 details{border-top:1px solid var(--line);padding:14px 0}
@@ -72,26 +81,59 @@ footer{padding:22px 4px 0;font-size:13px;color:var(--soft);font-weight:500}
 footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-weight:700}
 .nav{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:9;display:flex;max-width:456px;margin:0 auto;padding:7px 6px;border-radius:26px;background:var(--ink)}
 .nav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 2px;border-radius:20px;color:#b9ad9c;font:800 11.5px Inter,sans-serif;text-decoration:none}
-.nav a.on{background:var(--red);color:#fff}
+.nav a.on{background:var(--red);color:var(--on)}
 .nav svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hero .lead{font:700 17px/1.35 Inter,sans-serif;margin:0 0 16px;color:#efe6d6}
+.dis{display:grid;gap:10px}
+.msg{background:var(--card);border-radius:22px;padding:14px 16px 16px;box-shadow:0 2px 0 rgba(23,23,23,.06)}
+.msg .k{display:flex;justify-content:space-between;font:800 12px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:color-mix(in srgb,var(--red) 72%,#000)}
+.msg .k span:last-child{color:var(--soft);letter-spacing:.02em}
+.msg p{font:800 18px/1.28 Inter,sans-serif;margin-top:4px}
+.cita{margin-top:14px;background:var(--ink);color:var(--ow);border-radius:28px;padding:22px 20px}
+.cita .k{font:800 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#b9ad9c}
+.cita blockquote{font:900 25px/1.12 "Inter Tight",sans-serif;letter-spacing:-.03em;margin-top:8px}
+.cb{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border-radius:50%;border:2px solid var(--ink);background:none;color:var(--ink);font:800 13px Inter,sans-serif;cursor:pointer}
+.cb i{width:20px;height:20px;border-radius:50%;background:var(--red);box-shadow:inset 0 0 0 1.5px rgba(23,23,23,.25)}
+.tr{display:flex;align-items:center;gap:8px}
+#coul{border:0;border-radius:26px;padding:18px;margin:auto;max-width:360px;width:calc(100% - 24px);background:var(--card);color:var(--ink)}
+#coul::backdrop{background:rgba(23,23,23,.45)}
+#coul h3{font-size:24px;margin-bottom:12px}
+#coul .g{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+#coul .g button{display:flex;align-items:center;gap:10px;min-height:46px;padding:0 12px;border-radius:14px;border:2px solid transparent;background:var(--bg);color:var(--ink);font:800 15px Inter,sans-serif;cursor:pointer}
+#coul .g button[aria-pressed=true]{border-color:var(--ink)}
+#coul .g button:focus-visible{outline:2px dashed var(--ink);outline-offset:2px}
+#coul .g i{width:22px;height:22px;border-radius:50%;flex:none}
+#coul .x{margin-top:12px;width:100%;background:var(--ink);color:var(--ow)}
 </style>
 </head>
 <body>
 <div class="app">
-<div class="top"><a class="logo" href="#accueil">NO BULLSHIT.</a><a class="pill" href="#accueil" data-go>Préviens-moi</a></div>
+<div class="top"><a class="logo" href="#accueil">NO BULLSHIT.</a><div class="tr"><button type="button" class="cb" id="cb" aria-haspopup="dialog" aria-label="Changer la couleur du site"><i></i></button><a class="pill" href="#accueil" data-go>Préviens-moi</a></div></div>
 
 <header class="hero" id="accueil">
  <div class="r"><span>Version bêta</span><span>2027</span></div>
  <h1>Le planner pour les gens qui ont abandonné tous leurs planners.</h1>
+ <p class="lead">T’as quatre planners vides dans un tiroir et une liste de choses à faire qui date de l’an dernier ? Moi, je te parle tous les jours. Même les jours où t’as envie de rien.</p>
  <div class="now">
   <span class="k">Maintenant</span>
-  <p class="t">Je te parle cash. Les ventes ouvrent dans quelques heures.</p>
+  <p class="t">Je te parle cash. Les ventes ouvrent très bientôt : laisse ton e-mail, je te préviens.</p>
   <form id="jf" novalidate><input id="em" type="email" autocomplete="email" inputmode="email" maxlength="120" placeholder="Ton e-mail" aria-label="Ton e-mail"><button class="pill">Préviens-moi</button></form>
   <p class="st" id="st" role="status"></p>
   <p class="prix"><b>19,99 €</b> jusqu’au 17 janvier, sans abonnement.</p>
  </div>
 </header>
+
+<section>
+ <h2 class="pt pt2">Ce que je te dis.</h2>
+ <p class="pi">Des vrais messages de l’appli. Ils changent selon ton heure et ta journée.</p>
+ <div class="dis">
+  <div class="msg"><div class="k"><span>Maintenant</span><span>4 h 04</span></div><p>T’as pas les pouces crevés ? Va dormir, ma queen.</p></div>
+  <div class="msg"><div class="k"><span>Maintenant</span><span>17 h</span></div><p>Tu commences ta journée à 17 h ? Ok. Personne ne te juge ici. Une case, et on est parties.</p></div>
+  <div class="msg"><div class="k"><span>Maintenant</span><span>22 h</span></div><p>T’as passé la journée sans moi ? C’est pas grave. On rattrape en une minute.</p></div>
+  <div class="msg"><div class="k"><span>Ma semaine</span><span>Dimanche</span></div><p>Prévois aussi le fun. Sinon, il n’arrive jamais.</p></div>
+ </div>
+</section>
 
 <section id="apercu">
  <h2 class="pt pt2">Ce que tu as dans l’appli.</h2>
@@ -113,11 +155,24 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-weig
  <p class="pi">Qu’est-ce qui te prend la tête en ce moment ? Chaque rubrique est découpée en petites parties de quelques minutes.</p>
  <div class="bouger"><strong>Bouger</strong><span>Ton corps en 3D et tes exercices, à la maison ou à la salle.</span></div>
  <div class="rub" lang="fr">
-  <div><b>01</b>Les bases</div><div><b>02</b>Organiser sa vie</div><div><b>03</b>Charge mentale</div>
-  <div><b>04</b>Procras&shy;tination</div><div><b>05</b>Money</div><div><b>06</b>Projets &amp; carrière</div>
-  <div><b>07</b>Point d’étape</div><div><b>08</b>Love &amp; entourage</div><div><b>09</b>Sorties &amp; plaisirs</div>
-  <div><b>10</b>Téléphone &amp; façade</div><div><b>11</b>Idées &amp; envies</div><div><b>12</b>Reset</div>
+  <div><b>01</b>Les bases<small>Bon. On commence par toi.</small></div>
+  <div><b>02</b>Organiser sa vie<small>Ta vie n’est pas un post-it collé sur le frigo.</small></div>
+  <div><b>03</b>Charge mentale<small>On vide ton sac ?</small></div>
+  <div><b>04</b>Procrastination<small>Tu attends quoi, une convocation ?</small></div>
+  <div><b>05</b>Money<small>On regarde ton compte ?</small></div>
+  <div><b>06</b>Projets &amp; carrière<small>C’est pour quand, ton projet ?</small></div>
+  <div><b>07</b>Point d’étape<small>T’es encore là ? Sérieux ? Respect.</small></div>
+  <div><b>08</b>Love &amp; entourage<small>Alors, cette vie amoureuse ?</small></div>
+  <div><b>09</b>Sorties &amp; plaisirs<small>Tu sors quand, à part pour aller au taf ?</small></div>
+  <div><b>10</b>Téléphone &amp; façade<small>Tu vis ou tu regardes les autres vivre ?</small></div>
+  <div><b>11</b>Idées &amp; envies<small>Pas maintenant ne veut pas dire jamais.</small></div>
+  <div><b>12</b>Reset<small>Bon. On fait le point ?</small></div>
  </div>
+</section>
+
+<section class="cita">
+ <span class="k">Pourquoi j’existe</span>
+ <blockquote>« J’avais besoin qu’on me dise la vérité en face. Sans me juger. Alors j’ai créé le planner que j’aurais voulu avoir. »</blockquote>
 </section>
 
 <section class="fin" id="prix">
@@ -145,6 +200,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-weig
 </footer>
 </div>
 
+<dialog id="coul" aria-labelledby="coulT"><h3 id="coulT">Choisis ta couleur.</h3><div class="g"><button type="button" data-th="0" aria-pressed="false"><i style="background:#e3141b"></i>Rouge</button><button type="button" data-th="1" aria-pressed="false"><i style="background:#7d1730"></i>Bordeaux</button><button type="button" data-th="2" aria-pressed="false"><i style="background:#dc3472"></i>Rose</button><button type="button" data-th="3" aria-pressed="false"><i style="background:#c3aee8"></i>Lilas</button><button type="button" data-th="4" aria-pressed="false"><i style="background:#b04d27"></i>Terracotta</button><button type="button" data-th="5" aria-pressed="false"><i style="background:#16764a"></i>Vert</button><button type="button" data-th="6" aria-pressed="false"><i style="background:#81d8d0"></i>Tiffany</button><button type="button" data-th="7" aria-pressed="false"><i style="background:#2a2725"></i>Noir</button></div><button type="button" class="pill x" id="coulX">C’est bon</button></dialog>
+
 <nav class="nav" aria-label="Menu">
  <a href="#accueil" class="on"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg>Accueil</a>
  <a href="#apercu"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>L’appli</a>
@@ -156,6 +213,13 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-weig
 <script>
 {
 const $=i=>document.getElementById(i);
+const D=document.documentElement,TB=[...document.querySelectorAll('#coul [data-th]')];
+function th(k){D.dataset.th=k;TB.forEach(b=>b.setAttribute('aria-pressed',b.dataset.th===String(k)));try{localStorage.setItem('nb-site-th',k)}catch(e){}}
+let k0='0';try{k0=localStorage.getItem('nb-site-th')||'0'}catch(e){}th(k0);
+$('cb').addEventListener('click',()=>{try{$('coul').showModal()}catch(e){$('coul').setAttribute('open','')}const o=TB.find(b=>b.getAttribute('aria-pressed')==='true');o&&o.focus({preventScroll:true})});
+TB.forEach(b=>b.addEventListener('click',()=>th(b.dataset.th)));
+$('coulX').addEventListener('click',()=>{try{$('coul').close()}catch(e){$('coul').removeAttribute('open')}});
+$('coul').addEventListener('click',e=>{if(e.target===$('coul'))$('coul').close()});
 const T=[...document.querySelectorAll('[role=tab]')];
 function sel(i){T.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1;$(t.getAttribute('aria-controls')).hidden=k!==i})}
 T.forEach((t,i)=>{t.addEventListener('click',()=>sel(i));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const j=(i+(e.key==='ArrowRight'?1:T.length-1))%T.length;sel(j);T[j].focus()}})});
