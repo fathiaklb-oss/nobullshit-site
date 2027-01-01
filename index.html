@@ -35,6 +35,7 @@ a{color:inherit}
 .prix b{color:var(--ink)}
 .hero .ville{display:inline-block;margin-top:14px;font:800 15px Inter,sans-serif;border-bottom:2px solid currentColor}
 .pt{font-size:46px;text-transform:uppercase;margin:34px 2px 8px}
+.pt2{font-size:34px}
 .pi{margin:0 2px 16px}
 .seg{display:flex;gap:4px;padding:5px;border:2.5px solid var(--ink);border-radius:999px;background:var(--card);overflow-x:auto;scrollbar-width:none}
 .seg::-webkit-scrollbar{display:none}
@@ -93,9 +94,9 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-weig
 </header>
 
 <section id="apercu">
- <h2 class="pt">Dedans.</h2>
+ <h2 class="pt pt2">Ce que tu as dans l’appli.</h2>
  <p class="pi">Voilà à quoi je ressemble sur ton téléphone.</p>
- <div class="seg" role="tablist" aria-label="Les onglets du planner">
+ <div class="seg" role="tablist" aria-label="Les onglets de l’appli">
   <button role="tab" aria-selected="true" aria-controls="p1" id="t1">Aujourd’hui</button>
   <button role="tab" aria-selected="false" aria-controls="p2" id="t2">Semaine</button>
   <button role="tab" aria-selected="false" aria-controls="p3" id="t3">Bouger</button>
@@ -103,8 +104,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-weig
  </div>
  <div class="pan" role="tabpanel" id="p1" aria-labelledby="t1"><h3>Je sais quelle heure il est chez toi.</h3><p>Une priorité par jour, tes habitudes, et un mode strict minimum pour les jours sans.</p><div class="ecran"><img src="img/accueil.jpg" alt="L’accueil la nuit : T’as pas les pouces crevés ? Va dormir, ma queen." width="780" height="1040"></div></div>
  <div class="pan" role="tabpanel" id="p2" aria-labelledby="t2" hidden><h3>Ta semaine sur un seul écran.</h3><p>Ton agenda, tes repas et ta liste de courses au même endroit. Tu touches une heure, tu notes.</p><div class="ecran"><img src="img/semaine.jpg" alt="L’agenda de la semaine avec des rendez-vous en couleur." width="780" height="1350" loading="lazy"></div></div>
- <div class="pan" role="tabpanel" id="p3" aria-labelledby="t3" hidden><h3>64 exercices, montrés pour de vrai.</h3><p>Un mannequin en 3D fait chaque mouvement. Brassière, tenue couvrante, avec ou sans hijab.</p><div class="ecran"><img src="img/sport.jpg" alt="Le mannequin en 3D fait un squat une jambe sur le canapé." width="780" height="1688" loading="lazy"></div></div>
- <div class="pan" role="tabpanel" id="p4" aria-labelledby="t4" hidden><h3>Les hommes mentent, pas les chiffres.</h3><p>Tes jours d’affilée, ton record et ta progression, semaine après semaine.</p><div class="ecran"><img src="img/evolution.jpg" alt="La page Ton évolution : 6 jours d’affilée." width="780" height="1280" loading="lazy"></div></div>
+ <div class="pan" role="tabpanel" id="p3" aria-labelledby="t3" hidden><h3>64 exercices, montrés pour de vrai.</h3><p>Un mannequin en 3D fait chaque mouvement. Brassière, tenue couvrante, avec ou sans hijab.</p><div class="ecran"><img src="img/sport.jpg" style="object-position:50% 38%" alt="Le mannequin en 3D fait un squat une jambe sur le canapé." width="780" height="1688" loading="lazy"></div></div>
+ <div class="pan" role="tabpanel" id="p4" aria-labelledby="t4" hidden><h3>Les hommes mentent, pas les chiffres.</h3><p>Ton moral, ton sommeil, ton eau, ton sport, ta priorité et tes habitudes, en un coup d’œil.</p><div class="ecran"><img src="img/evolution.jpg" alt="Ta progression : six anneaux de couleur, un par thème." width="732" height="1290" loading="lazy"></div></div>
 </section>
 
 <section id="rubriques">
@@ -146,7 +147,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-weig
 
 <nav class="nav" aria-label="Menu">
  <a href="#accueil" class="on"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg>Accueil</a>
- <a href="#apercu"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>Dedans</a>
+ <a href="#apercu"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>L’appli</a>
  <a href="#rubriques"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Rubriques</a>
  <a href="#prix"><svg viewBox="0 0 24 24"><path d="M17 6.5A6.5 6.5 0 1 0 17 17.5"/><path d="M4 10.5h9M4 13.5h9"/></svg>Prix</a>
  <a href="#questions"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg>Questions</a>
