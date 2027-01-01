@@ -22,7 +22,6 @@ p{margin:0}button,input,select{font:inherit;color:inherit}button{cursor:pointer;
 
 .afnf{margin:12px 0 4px}.afnf label{display:block;font:800 15px Inter,sans-serif;margin-bottom:6px}.afnf div{display:flex;gap:8px}.afnf input{flex:1;min-width:0;min-height:48px}.afnf .btn,.afag .afnf button.btn{flex:none;min-height:48px;padding:0 18px;border:0;border-radius:999px;background:var(--ink);color:#f0e6d6;font:800 15px Inter,sans-serif;text-decoration:none;margin:0}.afnf input.f,.afag .afnf input.f{border:2px solid var(--ink);border-radius:14px;background:#fff;color:var(--ink);padding:0 14px;font:600 16px Inter,sans-serif}.afag .afnf{margin-top:10px}.afdmt{font-weight:700}
 
-.foldable{position:relative}.fbtn{position:absolute;top:10px;right:10px;z-index:4;width:40px;height:40px;border:0;border-radius:50%;background:none;color:inherit;font:700 22px Inter,sans-serif;line-height:1;cursor:pointer;transform:rotate(180deg);transition:transform .2s}.fold-on>.fbtn{transform:none}.foldable.fold-on{max-height:66px;overflow:hidden}
 </style>
 </head>
 <body><div id="boot" aria-hidden="true" style="position:fixed;inset:0;z-index:100000;display:grid;place-items:center;background:#e9e1d0;transition:opacity .35s ease"><b style="font:900 34px/1 'Inter Tight',Inter,system-ui,sans-serif;letter-spacing:-.04em;color:#171717">NO BULLSHIT<span style="color:#d12a2a">.</span></b></div><script>(function(){var d=document.getElementById('boot'),f=function(){if(!d||!d.parentNode)return;d.style.opacity='0';setTimeout(function(){d.remove()},380)};window.addEventListener('load',function(){requestAnimationFrame(function(){requestAnimationFrame(function(){setTimeout(f,120)})})});setTimeout(f,9000)})();</script>
@@ -3440,13 +3439,7 @@ let svKm=null;function svK(){if(svKm)return svKm;svKm={};try{const s=CUI,i=s.ind
 mhome();musi();mcol();all();ecran();mplace();if(S.name&&S.en){enter();count()}else porte()
 }
 
-/* replier chaque bloc de l'accueil, comme « Ta journée » */
-const FOLDS=['#ny > .nyq','#afru','#boa','#afsv','#q5x','#q5m','#ami','#vt > .q5w'];
-function foldKey(el){return el.id||('t:'+(((el.querySelector('small,h2,h3,b')||{}).textContent||'').trim().slice(0,30)))}
-let FOLD={};try{FOLD=JSON.parse(localStorage.getItem('nb-fold')||'{}')||{}}catch(e){}
-function foldUp(){try{const V=document.getElementById('vt');if(!V||!V.offsetParent)return;document.querySelectorAll(FOLDS.join(',')).forEach(el=>{if(el.offsetHeight===0)return;const k=foldKey(el);if(!k||k==='t:')return;el.classList.add('foldable');el.classList.toggle('fold-on',!!FOLD[k]);let b=el.querySelector(':scope>.fbtn');if(!b){b=document.createElement('button');b.className='fbtn';b.type='button';b.textContent='⌄';el.prepend(b)}b.dataset.fk=k;b.setAttribute('aria-label',FOLD[k]?'Déplier ce bloc':'Replier ce bloc');b.setAttribute('aria-expanded',String(!FOLD[k]))})}catch(e){}}
-document.addEventListener('click',e=>{const b=e.target.closest('.fbtn');if(!b)return;e.stopPropagation();e.preventDefault();const k=b.dataset.fk;FOLD[k]=!FOLD[k];try{localStorage.setItem('nb-fold',JSON.stringify(FOLD))}catch(_){}try{son('clic')}catch(_){}foldUp()},true);
-setInterval(foldUp,600);
+try{localStorage.removeItem('nb-fold')}catch(e){}
 </script>
 </body>
 </html>
