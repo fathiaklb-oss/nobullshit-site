@@ -83,6 +83,21 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-weig
 .nav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 2px;border-radius:20px;color:#b9ad9c;font:800 11.5px Inter,sans-serif;text-decoration:none}
 .nav a.on{background:var(--red);color:var(--on)}
 .nav svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
+.pay figure{margin:0;border-radius:20px;overflow:hidden;background:var(--card)}
+.pay img{display:block;width:100%;height:auto}
+.pay figcaption{padding:8px 10px;font:800 13px Inter,sans-serif}
+.pts3{display:grid;gap:8px}
+.pts3>div,.org>div{background:var(--card);border-radius:22px;padding:16px}
+.pts3 h3{font-size:22px;margin-bottom:6px}
+.pts3 p,.org p{color:var(--soft);font-size:15px}
+.org{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.org h3{font-size:19px;margin-bottom:6px;color:color-mix(in srgb,var(--red) 72%,#000)}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin:0 -12px;padding-left:12px;padding-right:12px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:0 0 62%;margin:0;scroll-snap-align:start}
+.strip img{display:block;width:100%;height:340px;object-fit:cover;object-position:top;border-radius:20px;border:3px solid var(--ink);background:var(--ink)}
+.strip figcaption{font:800 14px Inter,sans-serif;margin-top:6px}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .hero .lead{font:700 17px/1.35 Inter,sans-serif;margin:0 0 16px;color:#efe6d6}
 .dis{display:grid;gap:10px}
@@ -112,9 +127,9 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-weig
 <div class="top"><a class="logo" href="#accueil">NO BULLSHIT.</a><div class="tr"><button type="button" class="cb" id="cb" aria-haspopup="dialog" aria-label="Changer la couleur du site"><i></i></button><a class="pill" href="#accueil" data-go>Préviens-moi</a></div></div>
 
 <header class="hero" id="accueil">
- <div class="r"><span>Version bêta</span><span>2027</span></div>
+ <div class="r"><span>E-planner · version bêta</span><span>2027</span></div>
  <h1>Le planner pour les gens qui ont abandonné tous leurs planners.</h1>
- <p class="lead">T’as quatre planners vides dans un tiroir et une liste de choses à faire qui date de l’an dernier ? Moi, je te parle tous les jours. Même les jours où t’as envie de rien.</p>
+ <p class="lead">Je suis ton e-planner pour 2027. Un peu comme une amie qui te dit la vérité : tu choisis ton objectif, et on y travaille ensemble, tous les jours. Je te motive, je te recadre, et je ne te lâche pas.</p>
  <div class="now">
   <span class="k">Maintenant</span>
   <p class="t">Je te parle cash. Les ventes ouvrent très bientôt : laisse ton e-mail, je te préviens.</p>
@@ -124,30 +139,33 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-weig
  </div>
 </header>
 
-<section>
- <h2 class="pt pt2">Ce que je te dis.</h2>
- <p class="pi">Des vrais messages de l’appli. Ils changent selon ton heure et ta journée.</p>
- <div class="dis">
-  <div class="msg"><div class="k"><span>Maintenant</span><span>4 h 04</span></div><p>T’as pas les pouces crevés ? Va dormir, ma queen.</p></div>
-  <div class="msg"><div class="k"><span>Maintenant</span><span>17 h</span></div><p>Tu commences ta journée à 17 h ? Ok. Personne ne te juge ici. Une case, et on est parties.</p></div>
-  <div class="msg"><div class="k"><span>Maintenant</span><span>22 h</span></div><p>T’as passé la journée sans moi ? C’est pas grave. On rattrape en une minute.</p></div>
-  <div class="msg"><div class="k"><span>Ma semaine</span><span>Dimanche</span></div><p>Prévois aussi le fun. Sinon, il n’arrive jamais.</p></div>
+<section id="paysage">
+ <h2 class="pt pt2">Ton paysage.</h2>
+ <div class="pay"><figure><img src="img/paysage0.jpg" alt="Le paysage de Paris tout pâle, le matin." width="812" height="590" loading="lazy"><figcaption>Le matin</figcaption></figure><figure><img src="img/paysage1.jpg" alt="Le même paysage en couleurs, avec le tampon de la journée." width="812" height="590" loading="lazy"><figcaption>Tout est fait</figcaption></figure></div>
+ <div class="pts3">
+  <div><h3>Ton paysage se colore avec toi.</h3><p>Le matin, il est tout pâle. Tu écris ce que tu as à faire, et tout ce que tu fais le colore un peu plus. Tu as tout fait ? Ton paysage est en couleurs, et je tamponne ta journée. Oui, comme à l’école.</p></div>
+  <div><h3>Ton avatar, c’est toi.</h3><p>Tu choisis son teint, ses cheveux et ton voile si tu veux. Il se promène dans ton paysage.</p></div>
+  <div><h3>Ta ville.</h3><p>Ton paysage dépend de la ville où tu habites. Pendant la bêta, seul Paris a le sien. Pour les autres villes, tu as un paysage simple, en attendant le tien.</p></div>
  </div>
 </section>
 
 <section id="apercu">
- <h2 class="pt pt2">Ce que tu as dans l’appli.</h2>
- <p class="pi">Voilà à quoi je ressemble sur ton téléphone.</p>
- <div class="seg" role="tablist" aria-label="Les onglets de l’appli">
-  <button role="tab" aria-selected="true" aria-controls="p1" id="t1">Aujourd’hui</button>
-  <button role="tab" aria-selected="false" aria-controls="p2" id="t2">Semaine</button>
-  <button role="tab" aria-selected="false" aria-controls="p3" id="t3">Bouger</button>
-  <button role="tab" aria-selected="false" aria-controls="p4" id="t4">Évolution</button>
+ <h2 class="pt pt2">J’organise toute ta vie.</h2>
+ <div class="org">
+  <div><h3>Ta journée</h3><p>Tu écris ce que tu as à faire aujourd’hui ou dans la semaine, et tout arrive sur ton accueil. Une étoile pour ta priorité, si tu en as une.</p></div>
+  <div><h3>Ta semaine</h3><p>Ton agenda, tes repas et ta liste de courses.</p></div>
+  <div><h3>Ton argent</h3><p>Ton compte, ton coussin de sécurité, tes abonnements et tes bocaux d’objectifs.</p></div>
+  <div><h3>Ton corps</h3><p>64 exercices montrés par un mannequin en 3D, à la maison ou à la salle.</p></div>
+  <div><h3>Ta tête</h3><p>La charge mentale, la procrastination, et un reset quand tout a lâché.</p></div>
+  <div><h3>Ton évolution</h3><p>Ton moral, ton sommeil, ton eau, ton sport, en anneaux de couleur.</p></div>
  </div>
- <div class="pan" role="tabpanel" id="p1" aria-labelledby="t1"><h3>Je sais quelle heure il est chez toi.</h3><p>Une priorité par jour, tes habitudes, et un mode strict minimum pour les jours sans.</p><div class="ecran"><img src="img/accueil.jpg" alt="L’accueil la nuit : T’as pas les pouces crevés ? Va dormir, ma queen." width="780" height="1040"></div></div>
- <div class="pan" role="tabpanel" id="p2" aria-labelledby="t2" hidden><h3>Ta semaine sur un seul écran.</h3><p>Ton agenda, tes repas et ta liste de courses au même endroit. Tu touches une heure, tu notes.</p><div class="ecran"><img src="img/semaine.jpg" alt="L’agenda de la semaine avec des rendez-vous en couleur." width="780" height="1350" loading="lazy"></div></div>
- <div class="pan" role="tabpanel" id="p3" aria-labelledby="t3" hidden><h3>64 exercices, montrés pour de vrai.</h3><p>Un mannequin en 3D fait chaque mouvement. Brassière, tenue couvrante, avec ou sans hijab.</p><div class="ecran"><img src="img/sport.jpg" style="object-position:50% 38%" alt="Le mannequin en 3D fait un squat une jambe sur le canapé." width="780" height="1688" loading="lazy"></div></div>
- <div class="pan" role="tabpanel" id="p4" aria-labelledby="t4" hidden><h3>Les hommes mentent, pas les chiffres.</h3><p>Ton moral, ton sommeil, ton eau, ton sport, ta priorité et tes habitudes, en un coup d’œil.</p><div class="ecran"><img src="img/evolution.jpg" alt="Ta progression : six anneaux de couleur, un par thème." width="732" height="1290" loading="lazy"></div></div>
+ <p class="pi" style="margin-top:18px">Fais glisser pour voir l’appli.</p>
+ <div class="strip">
+  <figure><img src="img/semaine.jpg" alt="L’agenda de la semaine avec des rendez-vous en couleur." loading="lazy"><figcaption>Ta semaine</figcaption></figure>
+  <figure><img src="img/sport.jpg" style="object-position:50% 38%" alt="Le mannequin en 3D fait un squat une jambe sur le canapé." loading="lazy"><figcaption>Ton corps</figcaption></figure>
+  <figure><img src="img/evolution.jpg" alt="Ta progression : six anneaux de couleur." loading="lazy"><figcaption>Ton évolution</figcaption></figure>
+  <figure><img src="img/sommaire.jpg" alt="Le sommaire de la rubrique Charge mentale, en petites parties." loading="lazy"><figcaption>Une rubrique</figcaption></figure>
+ </div>
 </section>
 
 <section id="rubriques">
@@ -181,16 +199,16 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-weig
  <ul>
   <li><b>19,99 €</b> jusqu’au 17 janvier, puis 29,99 €. Un seul paiement, sans abonnement.</li>
   <li>Version bêta : je m’améliore chaque semaine, et tu as toutes les mises à jour.</li>
-  <li>Le livre papier arrive bientôt.</li>
+  <li>Le planner papier arrive bientôt.</li>
  </ul>
  <a class="pill" href="#accueil" data-go>Tant pis, je m’inscris</a>
 </section>
 
 <section class="faq" id="questions">
  <h2>Tes questions.</h2>
- <details><summary>C’est une appli ?</summary><p>Presque. Tu l’ajoutes à ton écran d’accueil en deux secondes, et il s’ouvre comme une appli, sur ton téléphone ou ta tablette. Il marche aussi sur ordinateur. Rien à télécharger.</p></details>
+ <details><summary>C’est un planner ?</summary><p>Oui : un e-planner, sur ton téléphone, ta tablette ou ton ordinateur. Tu l’ajoutes à ton écran d’accueil en deux secondes, et il s’ouvre comme une appli. Rien à télécharger. La version papier arrive bientôt.</p></details>
  <details><summary>C’est sorti ?</summary><p>Oui, en version bêta depuis le 1er janvier. Je m’améliore chaque semaine, et tu as toutes les mises à jour sans payer plus.</p></details>
- <details><summary>C’est combien ?</summary><p>19,99 € jusqu’au 17 janvier, puis 29,99 €. Tu paies une seule fois, sans abonnement. Le prix du livre sera annoncé avec sa date de sortie.</p></details>
+ <details><summary>C’est combien ?</summary><p>19,99 € jusqu’au 17 janvier, puis 29,99 €. Tu paies une seule fois, sans abonnement. Le prix du planner papier sera annoncé avec sa date de sortie.</p></details>
  <details><summary>Mes données sont où ?</summary><p>Sur ton téléphone. Ta santé, ton argent et ton cycle restent chez toi.</p></details>
 </section>
 
@@ -204,10 +222,10 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-weig
 
 <nav class="nav" aria-label="Menu">
  <a href="#accueil" class="on"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg>Accueil</a>
+ <a href="#paysage"><svg viewBox="0 0 24 24"><path d="M3 20l6-9 4 5 3-4 5 8z"/><circle cx="8" cy="6" r="2"/></svg>Paysage</a>
  <a href="#apercu"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>L’appli</a>
  <a href="#rubriques"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Rubriques</a>
  <a href="#prix"><svg viewBox="0 0 24 24"><path d="M17 6.5A6.5 6.5 0 1 0 17 17.5"/><path d="M4 10.5h9M4 13.5h9"/></svg>Prix</a>
- <a href="#questions"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg>Questions</a>
 </nav>
 
 <script>
@@ -220,10 +238,10 @@ $('cb').addEventListener('click',()=>{try{$('coul').showModal()}catch(e){$('coul
 TB.forEach(b=>b.addEventListener('click',()=>th(b.dataset.th)));
 $('coulX').addEventListener('click',()=>{try{$('coul').close()}catch(e){$('coul').removeAttribute('open')}});
 $('coul').addEventListener('click',e=>{if(e.target===$('coul'))$('coul').close()});
-const T=[...document.querySelectorAll('[role=tab]')];
+const T=[...document.querySelectorAll('[role=tab]')];if(T.length){
 function sel(i){T.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1;$(t.getAttribute('aria-controls')).hidden=k!==i})}
 T.forEach((t,i)=>{t.addEventListener('click',()=>sel(i));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const j=(i+(e.key==='ArrowRight'?1:T.length-1))%T.length;sel(j);T[j].focus()}})});
-sel(0);
+sel(0)}
 const L=[...document.querySelectorAll('.nav a')],S=L.map(a=>document.querySelector(a.getAttribute('href')));
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const i=S.indexOf(e.target);L.forEach((a,k)=>a.classList.toggle('on',k===i))}})},{rootMargin:'-45% 0px -50% 0px'});
 S.forEach(s=>io.observe(s));
