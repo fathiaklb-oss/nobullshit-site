@@ -3,236 +3,172 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>NO BULLSHIT. (essai du site)</title>
-<meta name="robots" content="noindex,nofollow">
+<title>NO BULLSHIT. (essai du site)</title><meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#ece2cf">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@800;900&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#ece2cf;--card:#f8f1e4;--red:#e3141b;--deep:#a8131c;--ink:#171717;--soft:#655c51;--line:#d3c5ab;--cream:#f0e6d6}
+:root{--bg:#ece2cf;--card:#f8f1e4;--red:#e3141b;--deep:#a8131c;--ink:#171717;--brun:#3a3330;--soft:#655c51;--line:#d3c5ab;--ow:#fbf4e8;--nuit:#080c23}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--ink);font:500 17px/1.5 Inter,system-ui,sans-serif;padding:0 12px}
-h1,h2,h3,.tt{font-family:"Inter Tight",Inter,sans-serif;font-weight:900;letter-spacing:-.035em;line-height:1}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--ink);font:600 16px/1.45 Inter,system-ui,sans-serif}
+.app{max-width:480px;margin:0 auto;padding:0 12px calc(110px + env(safe-area-inset-bottom))}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:900;letter-spacing:-.04em;line-height:.98}
 a{color:inherit}
-.wrap{max-width:980px;margin:0 auto}
-header{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:14px 4px;background:var(--bg)}
-header .logo{font:900 20px "Inter Tight",sans-serif;letter-spacing:-.04em;text-decoration:none}
-.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;border:0;background:var(--red);color:#fff;font:800 17px Inter,sans-serif;text-decoration:none;cursor:pointer}
-.pill.noir{background:var(--ink);color:var(--cream)}
-.pill.ligne{background:none;border:2px solid currentColor;color:inherit}
-header .pill{min-height:42px;padding:0 18px;font-size:15px}
-.card{border-radius:32px;padding:30px 22px;margin:0 0 14px}
-.rouge{background:var(--red);color:#fff}
-.noir{background:var(--ink);color:var(--cream)}
-.creme{background:var(--card)}
-.tag{display:block;font:800 13px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
-.rouge .tag{color:#ffd9d6}.creme .tag,.noir .tag{color:var(--red)}
-.noir .tag{color:#ff5a5e}
-h1{font-size:clamp(40px,11vw,76px)}
-h2{font-size:clamp(34px,9vw,58px);margin-bottom:14px}
-.lead{font-size:19px;font-weight:600;margin:16px 0 0;max-width:34em}
-.hero{padding-top:34px}
-.hero form{display:flex;gap:8px;margin-top:24px;flex-wrap:wrap}
-.hero input[type=email]{flex:1 1 220px;min-height:52px;border-radius:999px;border:0;padding:0 20px;font:600 17px Inter,sans-serif;color:var(--ink);background:#fff}
-.hero .pill{background:var(--ink);color:var(--cream);min-height:52px}
-.ver{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px;align-items:center}
-.ver span{font-weight:700;margin-right:4px}
-.ver label{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:2px solid rgba(255,255,255,.7);font-weight:700;font-size:15px;cursor:pointer}
-.ver input{position:absolute;opacity:0;pointer-events:none}
-.ver input:checked+label{background:#fff;color:var(--red);border-color:#fff}
-.ver input:focus-visible+label{outline:3px solid var(--ink)}
-.prix{margin-top:18px;font-weight:700}
-.prix b{font-size:22px}
-.st{min-height:1.5em;margin-top:10px;font-weight:700}
-.grille{display:grid;gap:26px;align-items:center}
-@media(min-width:760px){.grille{grid-template-columns:1fr 330px}.grille.inv{grid-template-columns:330px 1fr}.grille.inv .tel{order:-1}.card{padding:48px 44px}}
-.tel{justify-self:center;width:min(300px,78vw);border-radius:36px;overflow:hidden;border:6px solid var(--ink);background:var(--ink);box-shadow:0 18px 40px rgba(23,23,23,.22)}
-.noir .tel{border-color:#4a413c;background:#4a413c}
-.tel img{display:block;width:100%;height:auto}
-ul.pts{list-style:none;margin-top:18px}
-ul.pts li{position:relative;padding:12px 0 12px 30px;border-top:1px solid rgba(23,23,23,.14);font-weight:600}
-.noir ul.pts li{border-color:rgba(240,230,214,.18)}
-.rouge ul.pts li{border-color:rgba(255,255,255,.3)}
-ul.pts li:before{content:"";position:absolute;left:2px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--red)}
-.rouge ul.pts li:before{background:#fff}
-.rub{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:22px}
-@media(min-width:760px){.rub{grid-template-columns:repeat(4,1fr)}}
-.rub div{border-radius:20px;padding:14px 14px 16px;background:var(--red);color:#fff}
-.rub div:nth-child(3n+2){background:#3a3330}.rub div:nth-child(3n){background:var(--deep)}
-.rub b{display:block;font:900 30px "Inter Tight",sans-serif;opacity:.55;letter-spacing:-.04em}
-.rub strong{display:block;font:900 15px "Inter Tight",sans-serif;text-transform:uppercase;letter-spacing:-.01em;margin-top:2px}
-.rub small{display:block;font-size:13.5px;font-weight:600;margin-top:6px;opacity:.92}
-.cta{margin-top:24px}
-.deux{display:grid;gap:12px;margin-top:20px}
-@media(min-width:760px){.deux{grid-template-columns:1fr 1fr}}
-.deux>div{border-radius:24px;padding:24px;border:2px solid var(--ink)}
-.deux .on{background:var(--ink);color:var(--cream)}
-.deux h3{font-size:32px;margin:6px 0 10px}
-.deux .tag{margin:0}
-blockquote{font:800 clamp(24px,6vw,36px)/1.15 "Inter Tight",sans-serif;letter-spacing:-.03em}
-details{border-top:1px solid var(--line);padding:16px 0}
-details:last-child{border-bottom:1px solid var(--line)}
-summary{font:800 20px "Inter Tight",sans-serif;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
+.top{position:sticky;top:0;z-index:6;display:flex;align-items:center;justify-content:space-between;padding:12px 2px;background:var(--bg)}
+.logo{font:900 19px "Inter Tight",sans-serif;letter-spacing:-.04em;text-decoration:none}
+.pill{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;border:0;background:var(--red);color:#fff;font:800 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.top .pill{min-height:40px;padding:0 16px;font-size:14px}
+.hero{position:relative;border-radius:28px;overflow:hidden;background:var(--nuit) url(img/scene.jpg) center bottom/100% auto no-repeat;color:var(--ow);padding:18px 18px 215px}
+.hero .r{display:flex;justify-content:space-between;font:800 13px Inter,sans-serif;letter-spacing:.02em;text-transform:uppercase}
+.hero h1{font-size:38px;margin:10px 0 14px}
+.now{position:relative;z-index:1;background:var(--ow);color:var(--ink);border-radius:22px;padding:16px 16px 18px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.now .k{font:800 12px Inter,sans-serif;letter-spacing:.12em;color:var(--red);text-transform:uppercase}
+.now p.t{font:800 18px/1.25 Inter,sans-serif;margin:4px 0 12px}
+.now form{display:flex;flex-direction:column;gap:8px}
+.now input{min-height:50px;border-radius:999px;border:2px solid var(--ink);padding:0 18px;font:600 16px Inter,sans-serif;background:#fff;color:var(--ink)}
+.now .pill{width:100%}
+.st{font-weight:700;margin-top:8px}
+.st:empty{display:none}
+.prix{margin-top:10px;font-size:14px;color:var(--soft)}
+.prix b{color:var(--ink)}
+.hero .ville{display:inline-block;margin-top:14px;font:800 15px Inter,sans-serif;border-bottom:2px solid currentColor}
+.pt{font-size:46px;text-transform:uppercase;margin:34px 2px 8px}
+.pi{margin:0 2px 16px}
+.seg{display:flex;gap:4px;padding:5px;border:2.5px solid var(--ink);border-radius:999px;background:var(--card);overflow-x:auto;scrollbar-width:none}
+.seg::-webkit-scrollbar{display:none}
+.seg button{flex:1 0 auto;min-height:42px;padding:0 8px;border:0;border-radius:999px;background:none;color:var(--ink);font:800 13.5px Inter,sans-serif;cursor:pointer;white-space:nowrap}
+.seg button[aria-selected=true]{background:var(--ink);color:var(--ow)}
+.pan{margin-top:12px;background:var(--card);border-radius:28px;padding:20px 18px 18px}
+.pan[hidden]{display:none}
+.pan h3{font-size:30px;margin-bottom:6px}
+.pan p{color:var(--soft);margin-bottom:14px}
+.ecran{border-radius:22px;overflow:hidden;border:3px solid var(--ink);height:460px;background:var(--ink)}
+.ecran img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.rub{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.rub div{border-radius:18px;padding:10px 10px 12px;min-height:104px;display:flex;flex-direction:column;justify-content:space-between;background:var(--red);color:var(--ow);font:900 13px/1.05 "Inter Tight",sans-serif;text-transform:uppercase;letter-spacing:-.01em;hyphens:auto}
+.rub div:nth-child(3n+2){background:var(--brun)}.rub div:nth-child(3n){background:var(--deep)}
+.rub b{font-size:34px;opacity:.38;letter-spacing:-.05em}
+.bouger{display:flex;align-items:center;gap:14px;border:2.5px solid var(--ink);background:var(--card);border-radius:24px;padding:14px 18px;margin-bottom:8px}
+.bouger strong{font:900 24px "Inter Tight",sans-serif;text-transform:uppercase;letter-spacing:-.03em}
+.bouger span{font-weight:700;font-size:14px;line-height:1.25}
+.fin{margin-top:34px;background:var(--red);color:var(--ow);border-radius:28px;padding:24px 20px}
+.fin h2{font-size:36px;margin-bottom:10px}
+.fin ul{list-style:none;margin:16px 0 18px}
+.fin li{padding:10px 0;border-top:1px solid rgba(255,255,255,.3);font-weight:700}
+.fin li b{font:900 22px "Inter Tight",sans-serif}
+.fin .pill{background:var(--ink);width:100%}
+.faq{margin-top:14px;background:var(--card);border-radius:28px;padding:20px 18px 6px}
+.faq h2{font-size:32px;margin-bottom:6px}
+details{border-top:1px solid var(--line);padding:14px 0}
+summary{font:800 18px "Inter Tight",sans-serif;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";font-size:26px;line-height:.8}
+summary:after{content:"+";font-size:24px;line-height:.8}
 details[open] summary:after{content:"−"}
-details p{margin-top:10px;color:var(--soft);font-weight:600}
-footer{padding:26px 6px 60px;font-size:14px;color:var(--soft)}
-footer nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0;font-weight:700}
-footer p{max-width:40em}
-:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.rouge :focus-visible{outline-color:#fff}
+details p{margin-top:8px;color:var(--soft)}
+footer{padding:22px 4px 0;font-size:13px;color:var(--soft);font-weight:500}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:10px;font-weight:700}
+.nav{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:9;display:flex;max-width:456px;margin:0 auto;padding:7px 6px;border-radius:26px;background:var(--ink)}
+.nav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 2px;border-radius:20px;color:#b9ad9c;font:800 11.5px Inter,sans-serif;text-decoration:none}
+.nav a.on{background:var(--red);color:#fff}
+.nav svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header><a class="logo" href="#">NO BULLSHIT.</a><a class="pill" href="#haut" data-go>Préviens-moi</a></header>
+<div class="app">
+<div class="top"><a class="logo" href="#accueil">NO BULLSHIT.</a><a class="pill" href="#accueil" data-go>Préviens-moi</a></div>
 
-<section class="card rouge hero" id="haut">
- <span class="tag">Version bêta · 2027</span>
+<header class="hero" id="accueil">
+ <div class="r"><span>Version bêta</span><span>2027</span></div>
  <h1>Le planner pour les gens qui ont abandonné tous leurs planners.</h1>
- <p class="lead">Je suis interactif, je te parle cash, et je t’attends même les jours où t’as envie de rien. Surtout ces jours-là.</p>
- <form class="jf" id="jf" novalidate><input id="em" type="email" autocomplete="email" inputmode="email" maxlength="120" placeholder="Ton e-mail" aria-label="Ton e-mail"><button class="pill">Préviens-moi</button></form>
- <div class="ver ch" role="radiogroup" aria-label="Tu veux quelle version ?"><span>Tu veux quelle version ?</span>
-  <input type="radio" name="version" value="en ligne" id="v1" form="jf" checked><label for="v1">En ligne</label>
-  <input type="radio" name="version" value="papier" id="v2" form="jf"><label for="v2">Papier</label>
-  <input type="radio" name="version" value="les deux" id="v3" form="jf"><label for="v3">Les deux</label>
+ <div class="now">
+  <span class="k">Maintenant</span>
+  <p class="t">Je te parle cash. Les ventes ouvrent dans quelques heures.</p>
+  <form id="jf" novalidate><input id="em" type="email" autocomplete="email" inputmode="email" maxlength="120" placeholder="Ton e-mail" aria-label="Ton e-mail"><button class="pill">Préviens-moi</button></form>
+  <p class="st" id="st" role="status"></p>
+  <p class="prix"><b>19,99 €</b> jusqu’au 17 janvier, sans abonnement.</p>
  </div>
- <p class="st" id="st" role="status"></p>
- <p class="prix"><b>19,99 €</b> jusqu’au 17 janvier, puis 29,99 €. Un seul paiement, sans abonnement.</p>
- <p>Les ventes ouvrent dans quelques heures. Laisse ton e-mail : je te préviens dès que c’est ouvert.</p>
+</header>
+
+<section id="apercu">
+ <h2 class="pt">Dedans.</h2>
+ <p class="pi">Voilà à quoi je ressemble sur ton téléphone.</p>
+ <div class="seg" role="tablist" aria-label="Les onglets du planner">
+  <button role="tab" aria-selected="true" aria-controls="p1" id="t1">Aujourd’hui</button>
+  <button role="tab" aria-selected="false" aria-controls="p2" id="t2">Semaine</button>
+  <button role="tab" aria-selected="false" aria-controls="p3" id="t3">Bouger</button>
+  <button role="tab" aria-selected="false" aria-controls="p4" id="t4">Évolution</button>
+ </div>
+ <div class="pan" role="tabpanel" id="p1" aria-labelledby="t1"><h3>Je sais quelle heure il est chez toi.</h3><p>Une priorité par jour, tes habitudes, et un mode strict minimum pour les jours sans.</p><div class="ecran"><img src="img/accueil.jpg" alt="L’accueil la nuit : T’as pas les pouces crevés ? Va dormir, ma queen." width="780" height="1040"></div></div>
+ <div class="pan" role="tabpanel" id="p2" aria-labelledby="t2" hidden><h3>Ta semaine sur un seul écran.</h3><p>Ton agenda, tes repas et ta liste de courses au même endroit. Tu touches une heure, tu notes.</p><div class="ecran"><img src="img/semaine.jpg" alt="L’agenda de la semaine avec des rendez-vous en couleur." width="780" height="1350" loading="lazy"></div></div>
+ <div class="pan" role="tabpanel" id="p3" aria-labelledby="t3" hidden><h3>64 exercices, montrés pour de vrai.</h3><p>Un mannequin en 3D fait chaque mouvement. Brassière, tenue couvrante, avec ou sans hijab.</p><div class="ecran"><img src="img/sport.jpg" alt="Le mannequin en 3D fait un squat une jambe sur le canapé." width="780" height="1688" loading="lazy"></div></div>
+ <div class="pan" role="tabpanel" id="p4" aria-labelledby="t4" hidden><h3>Les hommes mentent, pas les chiffres.</h3><p>Tes jours d’affilée, ton record et ta progression, semaine après semaine.</p><div class="ecran"><img src="img/evolution.jpg" alt="La page Ton évolution : 6 jours d’affilée." width="780" height="1280" loading="lazy"></div></div>
 </section>
 
-<section class="card creme">
- <div class="grille">
-  <div>
-   <span class="tag">Aujourd’hui</span>
-   <h2>Je sais quelle heure il est chez toi.</h2>
-   <p class="lead">À 4 h du matin, je ne te parle pas de productivité. Je te dis d’aller dormir.</p>
-   <ul class="pts">
-    <li>Une seule priorité par jour. Le reste va dans ta liste de choses à faire.</li>
-    <li>Tes habitudes du matin et du soir, trois au maximum.</li>
-    <li>Un jour sans ? Le mode strict minimum réduit ta journée à trois choses : manger, boire un peu et faire une vraie pause.</li>
-   </ul>
-  </div>
-  <div class="tel"><img src="img/accueil.jpg" alt="L’accueil du planner la nuit, avec le message : T’as pas les pouces crevés ? Va dormir, ma queen." width="780" height="1040" loading="lazy"></div>
- </div>
-</section>
-
-<section class="card noir">
- <div class="grille inv">
-  <div>
-   <span class="tag">Ma semaine</span>
-   <h2>Ta semaine tient sur un seul écran.</h2>
-   <p class="lead">Ton agenda, tes repas et ta liste de courses sont au même endroit. Tu touches une heure, tu notes ton rendez-vous.</p>
-   <ul class="pts">
-    <li>Chaque rendez-vous garde sa couleur d’une semaine à l’autre.</li>
-    <li>Des repas rapides pour les jours pressés, et ta liste de courses à portée de main.</li>
-    <li>Et si tu oublies de prévoir du fun, je te le fais remarquer.</li>
-   </ul>
-  </div>
-  <div class="tel"><img src="img/semaine.jpg" alt="L’agenda de la semaine avec des rendez-vous de couleurs différentes." width="780" height="1350" loading="lazy"></div>
+<section id="rubriques">
+ <h2 class="pt">Rubriques.</h2>
+ <p class="pi">Qu’est-ce qui te prend la tête en ce moment ? Chaque rubrique est découpée en petites parties de quelques minutes.</p>
+ <div class="bouger"><strong>Bouger</strong><span>Ton corps en 3D et tes exercices, à la maison ou à la salle.</span></div>
+ <div class="rub" lang="fr">
+  <div><b>01</b>Les bases</div><div><b>02</b>Organiser sa vie</div><div><b>03</b>Charge mentale</div>
+  <div><b>04</b>Procras&shy;tination</div><div><b>05</b>Money</div><div><b>06</b>Projets &amp; carrière</div>
+  <div><b>07</b>Point d’étape</div><div><b>08</b>Love &amp; entourage</div><div><b>09</b>Sorties &amp; plaisirs</div>
+  <div><b>10</b>Téléphone &amp; façade</div><div><b>11</b>Idées &amp; envies</div><div><b>12</b>Reset</div>
  </div>
 </section>
 
-<section class="card creme">
- <div class="grille">
-  <div>
-   <span class="tag">Rubriques</span>
-   <h2>12 rubriques. Zéro pincette.</h2>
-   <p class="lead">Chaque rubrique est découpée en petites parties. Tu choisis celle dont tu as besoin, tu la fais en quelques minutes, et tu reprends ta journée.</p>
-  </div>
-  <div class="tel"><img src="img/sommaire.jpg" alt="Le sommaire de la rubrique Charge mentale, en six parties : Ce qui te fatigue le plus, Vider ta tête, Dire non…" width="780" height="1110" loading="lazy"></div>
- </div>
- <div class="rub">
-  <div><b>01</b><strong>Les bases</strong><small>Bon. On commence par toi.</small></div>
-  <div><b>02</b><strong>Organiser sa vie</strong><small>Ta vie n’est pas un post-it collé sur le frigo.</small></div>
-  <div><b>03</b><strong>Charge mentale</strong><small>On vide ton sac ?</small></div>
-  <div><b>04</b><strong>Procrastination</strong><small>Tu attends quoi, une convocation ?</small></div>
-  <div><b>05</b><strong>Money</strong><small>On regarde ton compte ?</small></div>
-  <div><b>06</b><strong>Projets &amp; carrière</strong><small>C’est pour quand, ton projet ?</small></div>
-  <div><b>07</b><strong>Point d’étape</strong><small>T’es encore là ? Sérieux ? Respect.</small></div>
-  <div><b>08</b><strong>Love &amp; entourage</strong><small>Alors, cette vie amoureuse ?</small></div>
-  <div><b>09</b><strong>Sorties &amp; plaisirs</strong><small>Tu sors quand, à part pour aller au taf ?</small></div>
-  <div><b>10</b><strong>Téléphone &amp; façade</strong><small>Tu vis ou tu regardes les autres vivre ?</small></div>
-  <div><b>11</b><strong>Idées &amp; envies</strong><small>Pas maintenant ne veut pas dire jamais.</small></div>
-  <div><b>12</b><strong>Reset</strong><small>Bon. On fait le point ?</small></div>
- </div>
-</section>
-
-<section class="card noir">
- <div class="grille inv">
-  <div>
-   <span class="tag">Bouger</span>
-   <h2>Ton corps en 3D, et 64 exercices montrés pour de vrai.</h2>
-   <p class="lead">Un mannequin te montre chaque mouvement, à la maison ou à la salle. Je compte tes répétitions et tes temps de repos à ta place.</p>
-   <ul class="pts">
-    <li>Tu choisis ta tenue : brassière, tenue couvrante, avec ou sans hijab.</li>
-    <li>Une consigne courte sous chaque exercice, et la chose à ne pas faire, en gras.</li>
-   </ul>
-  </div>
-  <div class="tel"><img src="img/sport.jpg" alt="Le mannequin en 3D qui fait un squat une jambe sur le canapé, avec le compteur de répétitions." width="780" height="1367" loading="lazy"></div>
- </div>
-</section>
-
-<section class="card rouge">
- <div class="grille">
-  <div>
-   <span class="tag">Évolution</span>
-   <h2>Les hommes mentent, mais pas les chiffres.</h2>
-   <p class="lead">Tes jours d’affilée, ton record et ta progression, semaine après semaine. Tu vois ce que t’as fait, et ce qui te fait du bien.</p>
-   <a class="pill noir cta" href="#haut" data-go>Je veux mon planner</a>
-  </div>
-  <div class="tel"><img src="img/evolution.jpg" alt="La page Ton évolution, avec 6 jours d’affilée." width="780" height="1280" loading="lazy"></div>
- </div>
-</section>
-
-<section class="card noir">
- <span class="tag">Avertissement</span>
+<section class="fin" id="prix">
  <h2>Si tu es susceptible, ne me lis pas.</h2>
- <p class="lead">Je ne suis pas un coach. Je ne suis pas ton psy. Je ne suis pas là pour te caresser dans le sens du poil.</p>
- <a class="pill cta" href="#haut" data-go>Tant pis, je m’inscris</a>
+ <p>Je ne suis pas un coach. Je ne suis pas ton psy. Je ne suis pas là pour te caresser dans le sens du poil.</p>
+ <ul>
+  <li><b>19,99 €</b> jusqu’au 17 janvier, puis 29,99 €. Un seul paiement, sans abonnement.</li>
+  <li>Version bêta : je m’améliore chaque semaine, et tu as toutes les mises à jour.</li>
+  <li>Le livre papier arrive bientôt.</li>
+ </ul>
+ <a class="pill" href="#accueil" data-go>Tant pis, je m’inscris</a>
 </section>
 
-<section class="card creme">
- <span class="tag">En ligne ou sur papier ?</span>
- <h2>Deux versions, le même ton.</h2>
- <div class="deux">
-  <div class="on"><span class="tag">Version bêta</span><h3>En ligne.</h3><p>Sur ton téléphone, ta tablette ou ton ordinateur. 19,99 € jusqu’au 17 janvier, puis 29,99 €. Tu paies une seule fois, sans abonnement, et tu as toutes les mises à jour.</p></div>
-  <div><span class="tag">Prochainement</span><h3>Sur papier.</h3><p>Le même ton, dans un vrai livre, pour écrire à la main.</p></div>
- </div>
-</section>
-
-<section class="card rouge">
- <blockquote>« J’avais besoin qu’on me dise la vérité en face. Sans me juger. Alors j’ai créé le planner que j’aurais voulu avoir. »</blockquote>
-</section>
-
-<section class="card creme">
+<section class="faq" id="questions">
  <h2>Tes questions.</h2>
  <details><summary>C’est une appli ?</summary><p>Presque. Tu l’ajoutes à ton écran d’accueil en deux secondes, et il s’ouvre comme une appli, sur ton téléphone ou ta tablette. Il marche aussi sur ordinateur. Rien à télécharger.</p></details>
  <details><summary>C’est sorti ?</summary><p>Oui, en version bêta depuis le 1er janvier. Je m’améliore chaque semaine, et tu as toutes les mises à jour sans payer plus.</p></details>
- <details><summary>C’est combien ?</summary><p>La version en ligne coûte 19,99 € jusqu’au 17 janvier, puis 29,99 €. Tu paies une seule fois, sans abonnement. Le prix du livre sera annoncé avec sa date de sortie.</p></details>
+ <details><summary>C’est combien ?</summary><p>19,99 € jusqu’au 17 janvier, puis 29,99 €. Tu paies une seule fois, sans abonnement. Le prix du livre sera annoncé avec sa date de sortie.</p></details>
  <details><summary>Mes données sont où ?</summary><p>Sur ton téléphone. Ta santé, ton argent et ton cycle restent chez toi.</p></details>
- <a class="pill cta" href="#haut" data-go>Préviens-moi</a>
 </section>
 
 <footer>
  <nav><a href="https://www.instagram.com/nobullshitplanner/">Instagram</a><a href="https://www.tiktok.com/@nobullshitplanner">TikTok</a><a href="/mentions-legales.html">Mentions légales</a><a href="/cgv.html">CGV</a><a href="/confidentialite.html">Confidentialité</a></nav>
- <p><b>Ce que je fais de ton e-mail.</b> Ton e-mail sert seulement à te prévenir de la sortie de NO BULLSHIT et à te donner des nouvelles du projet. Il n’est ni vendu ni prêté. Pour le faire supprimer, utilise le lien de désinscription en bas de chaque e-mail ou écris à contact@thenobullshit.com.</p>
+ <p>Ton e-mail sert seulement à te prévenir de la sortie et à te donner des nouvelles du projet. Il n’est ni vendu ni prêté. Lien de désinscription en bas de chaque e-mail, ou contact@thenobullshit.com.</p>
 </footer>
 </div>
+
+<nav class="nav" aria-label="Menu">
+ <a href="#accueil" class="on"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9H4z"/></svg>Accueil</a>
+ <a href="#apercu"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>Dedans</a>
+ <a href="#rubriques"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>Rubriques</a>
+ <a href="#prix"><svg viewBox="0 0 24 24"><path d="M17 6.5A6.5 6.5 0 1 0 17 17.5"/><path d="M4 10.5h9M4 13.5h9"/></svg>Prix</a>
+ <a href="#questions"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/></svg>Questions</a>
+</nav>
+
 <script>
 {
-const ENVOI=/(^|\.)thenobullshit\.com$/.test(location.hostname)?'https://ace1933e.sibforms.com/serve/MUIFALa30Oyb5D0tHYiE4E1n-meBKjVFoUCnrlBOa9kPlzZ4LIjdSP5HCpbMJOcH7TyfOHrYXK6X1AVGGkXpLBDjU8Vb-iQyD2zQvQjtOkh5jADHhqM3T3HfT3IySq-y9Nps4WMsUqodXcJhFWEHzcvTtSQ9wQt2ZBLIjN5u8Gq-G06n7ZslQZD0PTgwetNB0UR_xmtCwtLMs4YShw==?isAjax=1':'';
 const $=i=>document.getElementById(i);
+const T=[...document.querySelectorAll('[role=tab]')];
+function sel(i){T.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1;$(t.getAttribute('aria-controls')).hidden=k!==i})}
+T.forEach((t,i)=>{t.addEventListener('click',()=>sel(i));t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const j=(i+(e.key==='ArrowRight'?1:T.length-1))%T.length;sel(j);T[j].focus()}})});
+sel(0);
+const L=[...document.querySelectorAll('.nav a')],S=L.map(a=>document.querySelector(a.getAttribute('href')));
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){const i=S.indexOf(e.target);L.forEach((a,k)=>a.classList.toggle('on',k===i))}})},{rootMargin:'-45% 0px -50% 0px'});
+S.forEach(s=>io.observe(s));
+const ENVOI=/(^|\.)thenobullshit\.com$/.test(location.hostname)?'https://ace1933e.sibforms.com/serve/MUIFALa30Oyb5D0tHYiE4E1n-meBKjVFoUCnrlBOa9kPlzZ4LIjdSP5HCpbMJOcH7TyfOHrYXK6X1AVGGkXpLBDjU8Vb-iQyD2zQvQjtOkh5jADHhqM3T3HfT3IySq-y9Nps4WMsUqodXcJhFWEHzcvTtSQ9wQt2ZBLIjN5u8Gq-G06n7ZslQZD0PTgwetNB0UR_xmtCwtLMs4YShw==?isAjax=1':'';
 $('jf').addEventListener('submit',async e=>{e.preventDefault();const v=$('em').value.trim(),o=$('st');
  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){o.textContent='Il manque un morceau à ton e-mail.';return $('em').focus()}
- if(!ENVOI){o.textContent='Aperçu : l’inscription marchera sur thenobullshit.com. Ici, ton e-mail n’a pas été enregistré.';return}
+ if(!ENVOI){o.textContent='Aperçu : l’inscription marche sur thenobullshit.com. Ici, ton e-mail n’a pas été enregistré.';return}
  o.textContent='J’envoie…';
- try{const r=await fetch(ENVOI,{method:'POST',headers:{Accept:'application/json'},body:new URLSearchParams({EMAIL:v,LINKEDIN:(document.querySelector('[name=version]:checked')||{value:'non précisé'}).value,email_address_check:'',locale:'fr'})});const d=await r.json();if(!r.ok||!d.success)throw 0;
-  $('jf').style.display=document.querySelector('.ch').style.display='none';o.textContent='C’est noté. Je te préviens dès que les ventes ouvrent. Envoie la page à ta copine qui a quatre planners vides.'}
+ try{const r=await fetch(ENVOI,{method:'POST',headers:{Accept:'application/json'},body:new URLSearchParams({EMAIL:v,LINKEDIN:'en ligne',email_address_check:'',locale:'fr'})});const d=await r.json();if(!r.ok||!d.success)throw 0;
+  $('jf').style.display='none';o.textContent='C’est noté. Je te préviens dès que les ventes ouvrent. Envoie la page à ta copine qui a quatre planners vides.'}
  catch(x){o.textContent='Ça n’a pas marché. Réessaie dans une minute.'}});
 document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',()=>setTimeout(()=>$('em').focus({preventScroll:true}),500)));
 }
